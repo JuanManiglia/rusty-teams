@@ -46,3 +46,5 @@ powershell.exe -NoProfile -Command '
   $shortcut.Save()
 '
 echo "installed $(cygpath -w "$installDir/teams.exe")"
+# The path patch drops the registry source of gpui-pre-windows from the lock file.
+git checkout -q -- Cargo.lock
